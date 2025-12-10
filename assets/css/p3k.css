@@ -1,0 +1,628 @@
+/* P3K Page Custom Styles */
+
+
+/* ============================================
+   CRITICAL FIX - Ensure content is visible
+   ============================================ */
+
+.wrapper.style1 {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: #fff !important;
+    padding: 4em 0 !important;
+}
+
+.wrapper.style1 .container {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+#main.special,
+article#main,
+article#main.special {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative;
+    z-index: 1;
+}
+
+#main.special>section,
+article#main>section,
+article#main.special>section {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+#main.special header,
+article#main header {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+
+/* Introduction Section */
+
+.intro-section {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+    color: white;
+    padding: 2em;
+    border-radius: 12px;
+    margin-bottom: 2em;
+    box-shadow: 0 5px 20px rgba(231, 76, 60, 0.3);
+}
+
+.intro-section h3 {
+    color: white;
+    margin-bottom: 0.8em;
+    font-size: 1.6em;
+}
+
+.intro-section p {
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 1.05em;
+}
+
+
+/* Principles Section */
+
+.principles-section {
+    margin: 2.5em 0;
+}
+
+.principles-section h3 {
+    color: #e74c3c;
+    font-size: 2em;
+    margin-bottom: 2em;
+    text-align: center;
+    padding-bottom: 0.5em;
+    border-bottom: 3px solid #e74c3c;
+}
+
+.principles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2em;
+    margin-top: 2em;
+}
+
+.principle-card {
+    background: white;
+    border: 2px solid #e8e8e8;
+    border-radius: 12px;
+    padding: 2em;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.principle-card:hover {
+    transform: translateY(-8px);
+    border-color: #e74c3c;
+    box-shadow: 0 8px 25px rgba(231, 76, 60, 0.25);
+}
+
+.principle-icon {
+    font-size: 3em;
+    margin-bottom: 0.5em;
+}
+
+.principle-card h4 {
+    color: #2c3e50;
+    margin-bottom: 0.8em;
+    font-size: 1.3em;
+}
+
+.principle-card p {
+    color: #666;
+    line-height: 1.6;
+    font-size: 0.95em;
+}
+
+
+/* Emergency Section */
+
+.emergency-section {
+    margin: 3em 0;
+}
+
+.emergency-section h3 {
+    color: #e74c3c;
+    font-size: 2em;
+    margin-bottom: 0.5em;
+    text-align: center;
+    padding-bottom: 0.5em;
+    border-bottom: 3px solid #e74c3c;
+}
+
+.emergency-instruction {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    margin-bottom: 2em;
+    font-size: 1.1em;
+}
+
+
+/* Emergency Item - Accordion Style */
+
+.emergency-item {
+    background: white;
+    border: 2px solid #e8e8e8;
+    border-radius: 12px;
+    margin-bottom: 1.5em;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    pointer-events: auto;
+    z-index: 5;
+}
+
+.emergency-item:hover {
+    border-color: #e74c3c;
+    box-shadow: 0 5px 20px rgba(231, 76, 60, 0.2);
+}
+
+.emergency-item.active {
+    border-color: #e74c3c;
+    box-shadow: 0 8px 25px rgba(231, 76, 60, 0.3);
+}
+
+
+/* Emergency Header - Clickable */
+
+.emergency-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+    padding: 1.5em 2em;
+    cursor: pointer;
+    background: linear-gradient(to right, #e74c3c 0%, #c0392b 100%);
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 10;
+    pointer-events: auto;
+    user-select: none;
+}
+
+.emergency-header:hover {
+    background: linear-gradient(to right, #c0392b 0%, #a93226 100%);
+}
+
+.emergency-header:hover .emergency-icon {
+    transform: scale(1.2) rotate(5deg);
+}
+
+.emergency-header:hover h4 {
+    color: white;
+}
+
+.emergency-header:hover .emergency-toggle {
+    color: white;
+    transform: scale(1.2);
+}
+
+.emergency-item.active .emergency-header {
+    background: linear-gradient(to right, #c0392b 0%, #a93226 100%);
+}
+
+.emergency-item.active .emergency-header h4,
+.emergency-item.active .emergency-header .emergency-toggle {
+    color: white;
+}
+
+.emergency-icon {
+    font-size: 2.5em;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.emergency-header h4 {
+    margin: 0;
+    color: white;
+    font-size: 1.3em;
+    flex-grow: 1;
+    transition: color 0.3s ease;
+}
+
+.emergency-toggle {
+    font-size: 2em;
+    font-weight: bold;
+    color: white;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+    width: 30px;
+    text-align: center;
+}
+
+.emergency-item.active .emergency-toggle {
+    transform: rotate(45deg);
+}
+
+
+/* Emergency Content - Expandable */
+
+.emergency-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.6s ease, padding 0.6s ease;
+    background: #fff9f8;
+}
+
+.emergency-item.active .emergency-content {
+    max-height: 5000px;
+    padding: 2em;
+    overflow: visible;
+}
+
+.emergency-content p {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 1em;
+}
+
+.emergency-content strong {
+    color: #2c3e50;
+    font-size: 1.05em;
+}
+
+.emergency-content ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0.8em 0;
+}
+
+.emergency-content ul li {
+    padding-left: 1.8em;
+    margin-bottom: 0.6em;
+    position: relative;
+    color: #666;
+    line-height: 1.6;
+}
+
+.emergency-content ul li:before {
+    content: "▸";
+    color: #e74c3c;
+    font-weight: bold;
+    position: absolute;
+    left: 0.3em;
+    font-size: 1.2em;
+}
+
+
+/* Kit Section */
+
+.kit-section {
+    margin: 3em 0;
+    padding: 2.5em;
+    background: #f8f9fa;
+    border-radius: 12px;
+}
+
+.kit-section h3 {
+    color: #e74c3c;
+    font-size: 2em;
+    margin-bottom: 2em;
+    text-align: center;
+}
+
+.kit-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2em;
+    margin-bottom: 2em;
+}
+
+.kit-category {
+    background: white;
+    padding: 2em;
+    border-radius: 10px;
+    border: 2px solid #e8e8e8;
+    transition: all 0.3s ease;
+}
+
+.kit-category:hover {
+    transform: translateY(-5px);
+    border-color: #e74c3c;
+    box-shadow: 0 8px 25px rgba(231, 76, 60, 0.2);
+}
+
+.kit-category h4 {
+    color: #2c3e50;
+    margin-bottom: 1em;
+    font-size: 1.3em;
+}
+
+.kit-category ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.kit-category ul li {
+    padding-left: 1.5em;
+    margin-bottom: 0.6em;
+    position: relative;
+    color: #666;
+    line-height: 1.6;
+}
+
+.kit-category ul li:before {
+    content: "✓";
+    color: #27ae60;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    font-size: 1.1em;
+}
+
+.kit-note {
+    background: #fff3cd;
+    border-left: 4px solid #ffc107;
+    padding: 1.5em;
+    border-radius: 8px;
+}
+
+.kit-note p strong {
+    color: #856404;
+}
+
+.kit-note ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 1em;
+}
+
+.kit-note ul li {
+    padding-left: 1.5em;
+    margin-bottom: 0.5em;
+    position: relative;
+    color: #856404;
+}
+
+.kit-note ul li:before {
+    content: "⚠";
+    position: absolute;
+    left: 0;
+}
+
+
+/* Emergency Numbers Section */
+
+.emergency-numbers {
+    margin: 3em 0;
+    padding: 2.5em;
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(231, 76, 60, 0.3);
+}
+
+.emergency-numbers h3 {
+    color: white;
+    font-size: 2em;
+    margin-bottom: 2em;
+    text-align: center;
+}
+
+.numbers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2em;
+}
+
+.number-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 2em;
+    border-radius: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.number-card:hover {
+    transform: scale(1.05);
+    border-color: white;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.number-icon {
+    font-size: 3em;
+    margin-bottom: 0.5em;
+}
+
+.number-card h4 {
+    color: #2c3e50;
+    margin-bottom: 0.5em;
+    font-size: 1.2em;
+}
+
+.number-card .number {
+    color: #e74c3c;
+    font-size: 2em;
+    font-weight: bold;
+    margin: 0;
+}
+
+
+/* Conclusion Section */
+
+.conclusion-section {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    padding: 2.5em;
+    border-radius: 12px;
+    margin: 2.5em 0;
+    box-shadow: 0 5px 20px rgba(245, 87, 108, 0.3);
+    text-align: center;
+}
+
+.conclusion-section h3 {
+    color: white;
+    margin-bottom: 1em;
+    font-size: 1.8em;
+}
+
+.conclusion-section p {
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 1.05em;
+}
+
+.highlight-text {
+    font-size: 1.4em;
+    margin-top: 1em;
+    padding: 0.8em;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    backdrop-filter: blur(10px);
+}
+
+
+/* Call to Action Section */
+
+.cta-section {
+    text-align: center;
+    margin: 3em 0;
+    padding: 2em;
+}
+
+.cta-section .button {
+    margin: 0.5em;
+    padding: 0.9em 2em;
+}
+
+
+/* Main Article Header */
+
+#main header h2 {
+    font-size: 2.5em;
+    color: #e74c3c;
+    margin-bottom: 0.5em;
+}
+
+#main header p {
+    font-size: 1.2em;
+    color: #666;
+    font-style: italic;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 980px) {
+    .principles-grid,
+    .kit-grid,
+    .numbers-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    .emergency-header {
+        padding: 1.2em 1.5em;
+        gap: 1em;
+    }
+    .emergency-icon {
+        font-size: 2em;
+    }
+    .emergency-header h4 {
+        font-size: 1.1em;
+    }
+}
+
+@media screen and (max-width: 736px) {
+    .intro-section,
+    .kit-section,
+    .emergency-numbers,
+    .conclusion-section {
+        padding: 1.5em;
+    }
+    .principles-grid,
+    .kit-grid,
+    .numbers-grid {
+        grid-template-columns: 1fr;
+    }
+    .emergency-header {
+        padding: 1em;
+        gap: 0.8em;
+    }
+    .emergency-icon {
+        font-size: 1.8em;
+    }
+    .emergency-header h4 {
+        font-size: 1em;
+    }
+    .emergency-toggle {
+        font-size: 1.5em;
+    }
+    .emergency-item.active .emergency-content {
+        padding: 1.5em;
+    }
+    #main header h2 {
+        font-size: 1.8em;
+    }
+    .cta-section .button {
+        display: block;
+        margin: 0.5em auto;
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+
+/* Animations */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.emergency-item {
+    animation: fadeIn 0.5s ease-out;
+}
+
+.emergency-item:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.emergency-item:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.emergency-item:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.emergency-item:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.emergency-item:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.emergency-item:nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+.emergency-item:nth-child(7) {
+    animation-delay: 0.7s;
+}
+
+.emergency-item:nth-child(8) {
+    animation-delay: 0.8s;
+}
+
+
+/* Smooth scroll behavior */
+
+html {
+    scroll-behavior: smooth;
+}

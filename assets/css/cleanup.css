@@ -1,0 +1,699 @@
+/* K3 Garment - Master Cleanup & Consistency CSS */
+
+
+/* ===== Reset & Base Styles ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+
+/* Ensure consistent spacing */
+
+article,
+section {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* ===== Page Wrapper & Container ===== */
+
+#page-wrapper {
+    display: block !important;
+    visibility: visible !important;
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    padding-top: 80px;
+}
+
+.wrapper {
+    display: block !important;
+    visibility: visible !important;
+    position: relative;
+}
+
+.container {
+    display: block !important;
+    visibility: visible !important;
+    position: relative;
+}
+
+
+/* ===== Header Styles ===== */
+
+#header {
+    position: relative;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("../../images/garment2.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    color: #fff;
+    text-align: center;
+    padding: 7.5em 0 2em 0;
+    cursor: default;
+    margin-top: 0;
+}
+
+body.homepage #header {
+    height: 100vh;
+    min-height: 40em;
+    padding-top: 0;
+}
+
+#header h1 {
+    color: #fff;
+    font-size: 3em;
+    line-height: 1em;
+    margin: 0;
+    padding: 0;
+}
+
+body.homepage #header h1 {
+    font-size: 4em;
+}
+
+#header h1 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* ===== Navigation Styles ===== */
+
+#nav {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    z-index: 9999 !important;
+    background: rgba(28, 9, 32, 0.95) !important;
+    backdrop-filter: blur(10px);
+    text-align: center;
+    overflow: visible !important;
+    padding: 1em 0 1em 0 !important;
+    margin: 0 !important;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease-in-out;
+}
+
+#nav.scrolled {
+    padding: 0.75em 0 0.75em 0 !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+#nav>ul {
+    line-height: 0px;
+    position: relative;
+    display: inline-block;
+    margin: 0 !important;
+    height: 21px;
+    border-left: solid 1px rgba(192, 192, 192, 0.35);
+    border-right: solid 1px rgba(192, 192, 192, 0.35);
+}
+
+#nav>ul:before,
+#nav>ul:after {
+    content: '';
+    display: block;
+    width: 300%;
+    position: absolute;
+    top: 50%;
+    margin-top: -2px;
+    height: 5px;
+    border-top: solid 1px rgba(192, 192, 192, 0.35);
+    border-bottom: solid 1px rgba(192, 192, 192, 0.35);
+}
+
+#nav>ul:before {
+    left: 100%;
+    margin-left: 1px;
+}
+
+#nav>ul:after {
+    right: 100%;
+    margin-right: 1px;
+}
+
+#nav>ul>li {
+    display: inline-block;
+    margin: -9px 0.5em 0 0.5em;
+    border-radius: 0.5em;
+    padding: 0.85em;
+    border: solid 1px transparent;
+    transition: all 0.35s ease-in-out;
+    list-style: none;
+}
+
+#nav>ul>li.active {
+    border-color: rgba(192, 192, 192, 0.35);
+}
+
+#nav>ul>li>a,
+#nav>ul>li>span {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    border: 0;
+    outline: 0;
+    font-size: 0.95em;
+    transition: color 0.35s ease-in-out;
+}
+
+#nav>ul>li:hover>a,
+#nav>ul>li:hover>span {
+    color: #ef8376;
+}
+
+#nav>ul>li>ul {
+    display: none;
+}
+
+
+/* Dropdown Menu Styling */
+
+.dropotron {
+    background: rgba(255, 255, 255, 0.98);
+    padding: 1em 1.25em 1em 1.25em;
+    line-height: 1em;
+    height: auto;
+    text-align: left;
+    border-radius: 0.5em;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3);
+    min-width: 12em;
+    margin-top: 0.5em;
+    list-style: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.dropotron li {
+    border-top: solid 1px rgba(128, 128, 128, 0.2);
+    color: #5b5b5b;
+    padding-left: 0;
+    list-style: none;
+}
+
+.dropotron li:first-child {
+    border-top: 0;
+}
+
+.dropotron li:hover {
+    color: #ef8376;
+    background: rgba(239, 131, 118, 0.05);
+    padding-left: 0.5em;
+    transition: all 0.3s ease-in-out;
+}
+
+.dropotron li a,
+.dropotron li span {
+    display: block;
+    border: 0;
+    padding: 0.5em 0 0.5em 0;
+    transition: color 0.35s ease-in-out;
+    color: inherit;
+    text-decoration: none;
+}
+
+.dropotron.level-0 {
+    margin-top: 0;
+    font-size: 0.9em;
+}
+
+
+/* ===== Main Content Styles ===== */
+
+article,
+section {
+    display: block !important;
+    visibility: visible !important;
+}
+
+.page-hero {
+    text-align: center;
+    padding: 3em 0 2em 0;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+    margin-bottom: 2em;
+}
+
+.page-hero h2 {
+    font-size: 2.5em;
+    margin: 0.5em 0;
+    color: #333;
+}
+
+.page-hero p {
+    font-size: 1.1em;
+    color: #666;
+    margin: 1em 0;
+}
+
+.section-label {
+    display: inline-block;
+    padding: 0.5em 1em;
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: 600;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 0.5em;
+}
+
+.section-title {
+    font-size: 1.8em;
+    margin: 0.5em 0 1.5em 0;
+    color: #333;
+}
+
+
+/* ===== Card & Info Styles ===== */
+
+.card-grid,
+.info-grid,
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5em;
+    margin: 2em 0;
+}
+
+.info-card,
+.card {
+    background: #fff;
+    border-radius: 8px;
+    padding: 1.5em;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+}
+
+.info-card:hover,
+.card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transform: translateY(-2px);
+}
+
+.info-card h4,
+.card h4 {
+    margin-top: 0;
+    margin-bottom: 1em;
+    color: #333;
+    font-size: 1.2em;
+}
+
+.info-card p,
+.card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.icon {
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+
+
+/* ===== Table Styles ===== */
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.styled-table thead tr {
+    background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%);
+    color: white;
+    text-align: left;
+    font-weight: 600;
+}
+
+.styled-table thead th {
+    padding: 1em;
+    border: none;
+}
+
+.styled-table tbody tr {
+    border-bottom: 1px solid #ddd;
+    transition: background-color 0.3s ease;
+}
+
+.styled-table tbody tr:nth-of-type(even) {
+    background-color: rgba(0, 0, 0, 0.02);
+}
+
+.styled-table tbody tr:hover {
+    background-color: rgba(37, 99, 235, 0.05);
+}
+
+.styled-table tbody td {
+    padding: 1em;
+}
+
+
+/* Color themes for different pages */
+
+.so .styled-table thead tr {
+    background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%) !important;
+}
+
+.smk3 .styled-table thead tr {
+    background: linear-gradient(135deg, #15803d 0%, #16a34a 100%) !important;
+}
+
+.audit .styled-table thead tr {
+    background: linear-gradient(135deg, #b45309 0%, #d97706 50%, #f59e0b 100%) !important;
+}
+
+
+/* ===== Accordion & Details Styles ===== */
+
+.accordion {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 1em;
+    overflow: hidden;
+}
+
+.accordion summary {
+    padding: 1em;
+    background: #f8f8f8;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    user-select: none;
+}
+
+.accordion summary:hover {
+    background: #f0f0f0;
+    color: #ef8376;
+}
+
+.accordion[open] summary {
+    background: #e8f4f8;
+    color: #2563eb;
+}
+
+.accordion ul {
+    padding: 1em;
+    list-style-position: inside;
+    background: #fafafa;
+}
+
+.accordion li {
+    margin: 0.5em 0;
+    color: #555;
+    line-height: 1.6;
+}
+
+
+/* ===== List Styles ===== */
+
+.list-compact {
+    list-style: none;
+    padding-left: 0;
+}
+
+.list-compact li {
+    padding: 0.5em 0 0.5em 1.5em;
+    position: relative;
+    color: #555;
+    line-height: 1.6;
+}
+
+.list-compact li:before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #16a34a;
+    font-weight: bold;
+}
+
+
+/* ===== Button Styles ===== */
+
+.button {
+    display: inline-block;
+    padding: 0.75em 1.5em;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-right: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+.button:hover {
+    background: #1e40af;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.button.alt {
+    background: #6b7280;
+}
+
+.button.alt:hover {
+    background: #4b5563;
+}
+
+
+/* ===== Footer Styles ===== */
+
+#footer {
+    position: relative;
+    background: #1a1a1a;
+    color: #fff;
+    padding: 3em 0 2em 0;
+    margin-top: 3em;
+    text-align: center;
+}
+
+#footer h3 {
+    color: #fff;
+    margin-bottom: 1em;
+    font-size: 1.2em;
+}
+
+#footer .links {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.5em 0;
+}
+
+#footer .links li {
+    margin: 0.5em 0;
+}
+
+#footer .links a {
+    color: #bbb;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+#footer .links a:hover {
+    color: #ef8376;
+}
+
+#footer .copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 1.5em;
+    font-size: 0.9em;
+    color: #999;
+}
+
+
+/* ===== Responsive Styles ===== */
+
+@media screen and (max-width: 1024px) {
+    #page-wrapper {
+        padding-top: 70px;
+    }
+    .page-hero h2 {
+        font-size: 2em;
+    }
+    .section-title {
+        font-size: 1.5em;
+    }
+    .card-grid,
+    .info-grid,
+    .details-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 1em;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #page-wrapper {
+        padding-top: 60px;
+    }
+    #header {
+        padding: 4em 0 1em 0;
+    }
+    #header h1 {
+        font-size: 1.8em;
+    }
+    body.homepage #header {
+        min-height: 30em;
+    }
+    body.homepage #header h1 {
+        font-size: 2em;
+    }
+    #nav {
+        padding: 0.75em 0 0.75em 0 !important;
+    }
+    #nav>ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        border: none;
+    }
+    #nav>ul:before,
+    #nav>ul:after {
+        display: none;
+    }
+    #nav>ul>li {
+        font-size: 0.85em;
+        padding: 0.6em 0.3em 0.6em 0.3em;
+        margin: 0 0.25em 0 0.25em;
+    }
+    .page-hero {
+        padding: 2em 1em;
+    }
+    .page-hero h2 {
+        font-size: 1.5em;
+    }
+    .section-title {
+        font-size: 1.2em;
+    }
+    .card-grid,
+    .info-grid,
+    .details-grid {
+        grid-template-columns: 1fr;
+        gap: 1em;
+    }
+    .styled-table thead {
+        display: none;
+    }
+    .styled-table tbody tr {
+        display: block;
+        margin-bottom: 1em;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+    }
+    .styled-table tbody td {
+        display: block;
+        padding: 0.5em 1em;
+        text-align: right;
+        border: none;
+        border-bottom: 1px solid #eee;
+    }
+    .styled-table tbody td:last-child {
+        border-bottom: none;
+    }
+    .styled-table tbody td:before {
+        content: attr(data-label);
+        float: left;
+        font-weight: 600;
+        color: #333;
+    }
+    .button {
+        display: block;
+        margin-bottom: 1em;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #page-wrapper {
+        padding-top: 50px;
+    }
+    #header {
+        padding: 2em 1em;
+    }
+    #header h1 {
+        font-size: 1.4em;
+    }
+    #nav>ul>li {
+        font-size: 0.75em;
+        padding: 0.4em 0.2em;
+        margin: 0 0.1em;
+    }
+    .page-hero {
+        padding: 1.5em 0.5em;
+    }
+    .page-hero h2 {
+        font-size: 1.2em;
+    }
+    .section-title {
+        font-size: 1em;
+    }
+    .section-label {
+        font-size: 0.75em;
+    }
+}
+
+
+/* ===== Utility Classes ===== */
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.text-left {
+    text-align: left;
+}
+
+.mb-0 {
+    margin-bottom: 0;
+}
+
+.mb-1 {
+    margin-bottom: 1em;
+}
+
+.mb-2 {
+    margin-bottom: 2em;
+}
+
+.mt-0 {
+    margin-top: 0;
+}
+
+.mt-1 {
+    margin-top: 1em;
+}
+
+.mt-2 {
+    margin-top: 2em;
+}
+
+.py-1 {
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+.py-2 {
+    padding-top: 2em;
+    padding-bottom: 2em;
+}

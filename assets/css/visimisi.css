@@ -1,0 +1,200 @@
+/* ============================================
+   Visi & Misi Page Styling
+   K3 Garment - Modern Design
+   ============================================ */
+
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --secondary: #10b981;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --surface: #ffffff;
+    --surface-alt: #f8fafc;
+    --border: #e2e8f0;
+}
+
+
+/* Hero Enhancement for VisiMisi */
+
+#main.special header h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 1rem;
+    position: relative;
+    display: inline-block;
+}
+
+#main.special header h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    border-radius: 2px;
+}
+
+
+/* Visi & Misi Cards */
+
+#main.special h3 {
+    font-size: 1.8rem;
+    color: var(--primary);
+    font-weight: 700;
+    margin-bottom: 1rem;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+#main.special h3::before {
+    content: '';
+    width: 6px;
+    height: 30px;
+    background: linear-gradient(180deg, var(--primary), var(--secondary));
+    border-radius: 3px;
+}
+
+#main.special>p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: var(--muted);
+    max-width: 800px;
+    margin: 0 auto 2rem;
+}
+
+
+/* Section Styling */
+
+#main.special section {
+    background: var(--surface);
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    margin-bottom: 2rem;
+    border: 1px solid var(--border);
+    transition: all 0.3s ease;
+}
+
+#main.special section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+    border-color: var(--primary);
+}
+
+#main.special section header h3 {
+    color: var(--ink);
+    margin-bottom: 1rem;
+}
+
+#main.special section p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* Nilai Perusahaan Grid */
+
+.container>h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    color: var(--ink);
+    margin-bottom: 0.5rem;
+}
+
+.row article.special {
+    background: var(--surface);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid var(--border);
+    margin-bottom: 2rem;
+}
+
+.row article.special:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.12);
+}
+
+.row article.special .image.featured {
+    overflow: hidden;
+    position: relative;
+}
+
+.row article.special .image.featured img {
+    transition: transform 0.5s ease;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.row article.special:hover .image.featured img {
+    transform: scale(1.1);
+}
+
+.row article.special .image.featured::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 50%, rgba(0, 0, 0, 0.1) 100%);
+    pointer-events: none;
+}
+
+.row article.special header {
+    padding: 1.5rem 1.5rem 0;
+}
+
+.row article.special header h3 {
+    margin: 0;
+}
+
+.row article.special header h3 a {
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 1.15rem;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.row article.special header h3 a:hover {
+    color: var(--primary);
+}
+
+.row article.special>p {
+    padding: 0 1.5rem 1.5rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+
+/* HR Styling */
+
+hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--border), transparent);
+    margin: 2rem 0;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    #main.special header h2 {
+        font-size: 1.8rem;
+    }
+    #main.special section {
+        padding: 1.5rem;
+    }
+    .row article.special .image.featured img {
+        height: 150px;
+    }
+}

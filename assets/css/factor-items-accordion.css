@@ -1,0 +1,146 @@
+/* ============================================
+   FACTOR ITEMS ACCORDION STYLING
+   For collapsible factor sections
+   ============================================ */
+
+.factors-section,
+.legal-section {
+  margin: var(--spacing-3xl) 0 var(--spacing-2xl);
+}
+
+.factors-instruction,
+.legal-instruction {
+  color: var(--gray-600);
+  font-style: italic;
+  font-size: 0.95rem;
+  margin: var(--spacing-lg) 0 var(--spacing-xl);
+  padding: var(--spacing-md);
+  background-color: var(--gray-50);
+  border-left: 3px solid var(--primary-blue-light);
+  border-radius: var(--radius-md);
+}
+
+.factor-item,
+.legal-item {
+  margin: var(--spacing-lg) 0;
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.factor-item:hover,
+.legal-item:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-blue-light);
+}
+
+.factor-header,
+.legal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-lg);
+  background-color: var(--gray-50);
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.3s ease;
+}
+
+.factor-header:hover,
+.legal-header:hover {
+  background-color: var(--gray-100);
+}
+
+.factor-icon {
+  font-size: 1.5rem;
+  margin-right: var(--spacing-md);
+  flex-shrink: 0;
+}
+
+.factor-header h4,
+.legal-header h4 {
+  flex: 1;
+  margin: 0;
+  color: var(--primary-blue);
+  font-size: 1.05rem;
+}
+
+.factor-toggle,
+.legal-toggle {
+  color: var(--primary-blue-light);
+  font-size: 1.5rem;
+  font-weight: 300;
+  transition: transform 0.3s ease;
+}
+
+.factor-item.active .factor-toggle,
+.legal-item.active .legal-toggle {
+  transform: rotate(45deg);
+}
+
+.factor-content,
+.legal-content {
+  display: none;
+  padding: var(--spacing-lg);
+  background: var(--white);
+  border-top: 1px solid var(--gray-200);
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.factor-item.active .factor-content,
+.legal-item.active .legal-content {
+  display: block;
+}
+
+.factor-content p,
+.legal-content p {
+  margin: var(--spacing-md) 0;
+  color: var(--gray-700);
+  line-height: 1.8;
+}
+
+.legal-title {
+  font-weight: 600;
+  color: var(--primary-blue);
+  margin: var(--spacing-md) 0 0 var(--spacing-2xl);
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+blockquote {
+  margin: var(--spacing-lg) 0;
+  padding: var(--spacing-lg);
+  border-left: 4px solid var(--primary-blue-light);
+  background-color: var(--gray-50);
+  font-style: italic;
+  color: var(--gray-700);
+}
+
+@media (max-width: 768px) {
+  .factor-header,
+  .legal-header {
+    padding: var(--spacing-md);
+  }
+
+  .factor-icon {
+    font-size: 1.25rem;
+  }
+
+  .factor-header h4,
+  .legal-header h4 {
+    font-size: 0.95rem;
+  }
+}

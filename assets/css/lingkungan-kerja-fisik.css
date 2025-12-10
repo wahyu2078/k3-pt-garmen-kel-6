@@ -1,0 +1,535 @@
+/* Lingkungan Kerja Fisik Custom Styles */
+
+
+/* ============================================
+   CRITICAL FIX - Ensure content is visible
+   ============================================ */
+
+.wrapper.style1 {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: #fff !important;
+    padding: 4em 0 !important;
+}
+
+.wrapper.style1 .container {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+#main.special,
+article#main,
+article#main.special {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative;
+    z-index: 1;
+}
+
+#main.special>section,
+article#main>section,
+article#main.special>section {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+#main.special header,
+article#main header {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+
+/* Introduction Section */
+
+.intro-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2.5em;
+    border-radius: 10px;
+    margin-bottom: 2.5em;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.intro-section h3 {
+    color: white;
+    margin-bottom: 1em;
+    font-size: 1.8em;
+}
+
+.intro-section p {
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 1.05em;
+}
+
+
+/* Factors Section */
+
+.factors-section {
+    margin: 3em 0;
+}
+
+.factors-section>h3 {
+    color: #d52349;
+    font-size: 2em;
+    margin-bottom: 0.5em;
+    text-align: center;
+    padding-bottom: 0.5em;
+    border-bottom: 3px solid #d52349;
+}
+
+.factors-instruction {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    margin-bottom: 2em;
+    font-size: 1.1em;
+}
+
+
+/* Factor Items */
+
+.factor-item {
+    background: #ffffff;
+    border: 2px solid #e8e8e8;
+    border-radius: 12px;
+    padding: 0;
+    margin-bottom: 2.5em;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.factor-item:hover {
+    border-color: #667eea;
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.2);
+}
+
+.factor-item.active {
+    border-color: #667eea;
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+}
+
+
+/* Factor Header */
+
+.factor-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 1.5em 2em;
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.factor-header:hover {
+    background: linear-gradient(135deg, #5568d3 0%, #6b3f91 100%);
+}
+
+.factor-header:hover .factor-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.factor-icon {
+    font-size: 2.5em;
+    filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.3));
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.factor-header h4 {
+    color: white;
+    margin: 0;
+    font-size: 1.5em;
+    font-weight: 600;
+    flex-grow: 1;
+}
+
+.factor-toggle {
+    font-size: 2em;
+    font-weight: bold;
+    color: white;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+    width: 30px;
+    text-align: center;
+}
+
+.factor-item.active .factor-toggle {
+    transform: rotate(45deg);
+}
+
+
+/* Factor Content */
+
+.factor-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.6s ease, padding 0.6s ease;
+    background: #f8f9fa;
+}
+
+.factor-item.active .factor-content {
+    max-height: 5000px;
+    padding: 2em;
+    overflow: visible;
+}
+
+.factor-content p {
+    line-height: 1.8;
+    margin-bottom: 1.2em;
+    color: #444;
+}
+
+.factor-content strong {
+    color: #2c3e50;
+    font-weight: 600;
+    font-size: 1.05em;
+}
+
+.factor-content ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 1em 0;
+}
+
+.factor-content>ul>li {
+    padding-left: 2em;
+    margin-bottom: 0.8em;
+    position: relative;
+    line-height: 1.7;
+    color: #555;
+}
+
+.factor-content>ul>li:before {
+    content: "▸";
+    color: #d52349;
+    font-weight: bold;
+    font-size: 1.2em;
+    position: absolute;
+    left: 0.5em;
+}
+
+
+/* Nested Lists */
+
+.factor-content ul ul {
+    margin-top: 0.5em;
+    margin-left: 1em;
+}
+
+.factor-content ul ul li {
+    padding-left: 1.5em;
+    margin-bottom: 0.5em;
+    font-size: 0.95em;
+}
+
+.factor-content ul ul li:before {
+    content: "•";
+    color: #667eea;
+    font-size: 1.3em;
+    left: 0;
+}
+
+
+/* Highlight Boxes */
+
+.highlight-box {
+    background: #f0f8ff;
+    border-left: 4px solid #3498db;
+    padding: 1.5em;
+    margin: 1.5em 0;
+    border-radius: 4px;
+}
+
+.warning-box {
+    background: #fff3cd;
+    border-left: 4px solid #ffc107;
+    padding: 1.5em;
+    margin: 1.5em 0;
+    border-radius: 4px;
+}
+
+.success-box {
+    background: #d4edda;
+    border-left: 4px solid #28a745;
+    padding: 1.5em;
+    margin: 1.5em 0;
+    border-radius: 4px;
+}
+
+
+/* Monitoring Section */
+
+.monitoring-section {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    padding: 2.5em;
+    border-radius: 10px;
+    margin: 2.5em 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.monitoring-section h3 {
+    color: white;
+    margin-bottom: 1.5em;
+    font-size: 1.8em;
+}
+
+.monitoring-content p {
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.95);
+    margin-bottom: 1.2em;
+}
+
+.monitoring-content strong {
+    color: white;
+    font-weight: 600;
+    font-size: 1.1em;
+}
+
+.monitoring-content ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.monitoring-content ul li {
+    padding-left: 2em;
+    margin-bottom: 0.8em;
+    position: relative;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.monitoring-content ul li:before {
+    content: "✓";
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.3em;
+    position: absolute;
+    left: 0.3em;
+}
+
+
+/* Conclusion Section */
+
+.conclusion-section {
+    background: #e8f5e9;
+    padding: 2.5em;
+    border-radius: 10px;
+    margin: 2.5em 0;
+    border-left: 5px solid #4caf50;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.conclusion-section h3 {
+    color: #2e7d32;
+    margin-bottom: 1em;
+    font-size: 1.8em;
+}
+
+.conclusion-section p {
+    line-height: 1.8;
+    color: #444;
+    font-size: 1.05em;
+}
+
+
+/* Call to Action Section */
+
+.cta-section {
+    text-align: center;
+    margin: 3em 0;
+    padding: 2.5em;
+    background: #f8f9fa;
+    border-radius: 10px;
+}
+
+.cta-section .button {
+    margin: 0.5em;
+    padding: 0.8em 2em;
+    font-size: 1em;
+}
+
+
+/* Main Article Header */
+
+#main header h2 {
+    font-size: 2.5em;
+    color: #d52349;
+    margin-bottom: 0.5em;
+}
+
+#main header p {
+    font-size: 1.2em;
+    color: #666;
+    font-style: italic;
+}
+
+
+/* Tables for Standards */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5em 0;
+}
+
+table th {
+    background: #667eea;
+    color: white;
+    padding: 1em;
+    text-align: left;
+    font-weight: 600;
+}
+
+table td {
+    padding: 0.8em 1em;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+table tr:hover {
+    background: #f5f5f5;
+}
+
+
+/* Info Cards */
+
+.info-card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 1.5em;
+    margin: 1em 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.info-card h5 {
+    color: #d52349;
+    margin-bottom: 0.8em;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 980px) {
+    .factor-header {
+        padding: 1.2em 1.5em;
+    }
+    .factor-icon {
+        font-size: 2em;
+    }
+    .factor-header h4 {
+        font-size: 1.3em;
+    }
+    .factor-content {
+        padding: 1.5em;
+    }
+}
+
+@media screen and (max-width: 736px) {
+    .intro-section,
+    .monitoring-section,
+    .conclusion-section {
+        padding: 1.5em;
+    }
+    .factor-item {
+        margin-bottom: 2em;
+    }
+    .factor-header {
+        padding: 1em;
+        flex-direction: column;
+        text-align: center;
+    }
+    .factor-icon {
+        font-size: 2.5em;
+    }
+    .factor-header h4 {
+        font-size: 1.2em;
+    }
+    .factor-content {
+        padding: 1.2em;
+    }
+    #main header h2 {
+        font-size: 1.8em;
+    }
+    #main header p {
+        font-size: 1em;
+    }
+    .cta-section .button {
+        display: block;
+        margin: 0.5em auto;
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+
+/* Print Styles */
+
+@media print {
+    .factor-item {
+        page-break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+    .factor-header {
+        background: #f0f0f0 !important;
+        color: #000 !important;
+    }
+    .monitoring-section,
+    .intro-section {
+        background: #f5f5f5 !important;
+        color: #000 !important;
+    }
+}
+
+
+/* Animations */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.factor-item {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.factor-item:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.factor-item:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.factor-item:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.factor-item:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.factor-item:nth-child(5) {
+    animation-delay: 0.5s;
+}
+
+.factor-item:nth-child(6) {
+    animation-delay: 0.6s;
+}

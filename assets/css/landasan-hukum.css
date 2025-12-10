@@ -1,0 +1,513 @@
+/* Landasan Hukum K3 Custom Styles */
+
+
+/* ============================================
+   CRITICAL FIX - Ensure content is visible
+   ============================================ */
+
+.wrapper.style1 {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: #fff !important;
+    padding: 4em 0 !important;
+}
+
+.wrapper.style1 .container {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+#main.special,
+article#main,
+article#main.special {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative;
+    z-index: 1;
+}
+
+#main.special>section,
+article#main>section,
+article#main.special>section {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+#main.special header,
+article#main header {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+
+/* Introduction Section */
+
+.intro-section {
+    background: #f8f9fa;
+    padding: 2em;
+    border-radius: 8px;
+    margin-bottom: 2em;
+    border-left: 4px solid #d52349;
+}
+
+.intro-section h3 {
+    color: #d52349;
+    margin-bottom: 1em;
+}
+
+.intro-section p {
+    line-height: 1.8;
+    color: #555;
+}
+
+
+/* Legal Section */
+
+.legal-section {
+    margin: 3em 0;
+}
+
+.legal-section>h3 {
+    color: #d52349;
+    font-size: 1.8em;
+    margin-bottom: 0.5em;
+    text-align: center;
+    padding-bottom: 0.5em;
+    border-bottom: 2px solid #d52349;
+}
+
+.legal-instruction {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    margin-bottom: 2em;
+    font-size: 1.1em;
+}
+
+
+/* Legal Items */
+
+.legal-item {
+    background: #fff;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 0;
+    margin-bottom: 2em;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.legal-item:hover {
+    border-color: #3498db;
+    box-shadow: 0 4px 16px rgba(52, 152, 219, 0.2);
+}
+
+.legal-item.active {
+    border-color: #3498db;
+    box-shadow: 0 6px 20px rgba(52, 152, 219, 0.3);
+}
+
+.legal-header {
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+    padding: 1.5em 2em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.legal-header:hover {
+    background: linear-gradient(135deg, #2980b9 0%, #21618c 100%);
+}
+
+.legal-header h4 {
+    color: white;
+    font-size: 1.4em;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.legal-toggle {
+    font-size: 2em;
+    font-weight: bold;
+    color: white;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+    width: 30px;
+    text-align: center;
+}
+
+.legal-item.active .legal-toggle {
+    transform: rotate(45deg);
+}
+
+.legal-title {
+    font-weight: bold;
+    color: #d52349;
+    font-size: 1.1em;
+    margin: 1em 2em 0;
+    font-style: italic;
+}
+
+.legal-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.6s ease, padding 0.6s ease;
+    background: #f8f9fa;
+}
+
+.legal-item.active .legal-content {
+    max-height: 5000px;
+    padding: 2em;
+    overflow: visible;
+}
+
+.legal-content p {
+    line-height: 1.8;
+    margin-bottom: 1em;
+    color: #555;
+}
+
+.legal-content strong {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.legal-content ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 1em 0;
+}
+
+.legal-content ul li {
+    padding-left: 2em;
+    margin-bottom: 0.8em;
+    position: relative;
+    line-height: 1.6;
+    color: #555;
+}
+
+.legal-content ul li:before {
+    content: "►";
+    color: #d52349;
+    font-weight: bold;
+    position: absolute;
+    left: 0.5em;
+}
+
+
+/* Blockquote Styling */
+
+blockquote {
+    background: #f0f8ff;
+    border-left: 5px solid #3498db;
+    padding: 1.5em;
+    margin: 1.5em 0;
+    font-style: italic;
+    color: #2c3e50;
+    border-radius: 4px;
+    line-height: 1.8;
+}
+
+
+/* Sanctions Section */
+
+.sanctions-section {
+    background: #fff3cd;
+    padding: 2em;
+    border-radius: 8px;
+    margin: 2em 0;
+    border-left: 4px solid #ffc107;
+}
+
+.sanctions-section h3 {
+    color: #856404;
+    margin-bottom: 1em;
+}
+
+.sanctions-content ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.sanctions-content ul li {
+    padding-left: 2em;
+    margin-bottom: 1em;
+    position: relative;
+    line-height: 1.6;
+}
+
+.sanctions-content ul li:before {
+    content: "⚠";
+    color: #ffc107;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    font-size: 1.2em;
+}
+
+.sanctions-content strong {
+    color: #856404;
+}
+
+
+/* Conclusion Section */
+
+.conclusion-section {
+    background: #e8f5e9;
+    padding: 2em;
+    border-radius: 8px;
+    margin: 2em 0;
+    border-left: 4px solid #4caf50;
+}
+
+.conclusion-section h3 {
+    color: #2e7d32;
+    margin-bottom: 1em;
+}
+
+.conclusion-section p {
+    line-height: 1.8;
+    color: #555;
+}
+
+
+/* Call to Action Section */
+
+.cta-section {
+    text-align: center;
+    margin: 3em 0;
+    padding: 2em;
+}
+
+.cta-section .button {
+    margin: 0.5em;
+}
+
+
+/* Main Article Header */
+
+#main header h2 {
+    font-size: 2.5em;
+    color: #d52349;
+    margin-bottom: 0.5em;
+}
+
+#main header p {
+    font-size: 1.2em;
+    color: #666;
+    font-style: italic;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 736px) {
+    .legal-item {
+        padding: 1.5em;
+    }
+    .legal-item h4 {
+        font-size: 1.2em;
+    }
+    #main header h2 {
+        font-size: 1.8em;
+    }
+    blockquote {
+        padding: 1em;
+        font-size: 0.95em;
+    }
+    .intro-section,
+    .sanctions-section,
+    .conclusion-section {
+        padding: 1.5em;
+    }
+}
+
+
+/* Print Styles */
+
+@media print {
+    .legal-item {
+        page-break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+    blockquote {
+        page-break-inside: avoid;
+    }
+}
+
+
+/* ============================================
+   LEGAL DOCUMENTS SECTION - DOWNLOAD CARDS
+   ============================================ */
+
+.legal-documents-section {
+    margin-top: 4rem;
+    padding: 3rem 2rem;
+    background: linear-gradient(135deg, rgba(245, 230, 211, 0.2) 0%, rgba(232, 212, 196, 0.15) 100%);
+    border-radius: 12px;
+}
+
+.legal-documents-section header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.legal-documents-section h3 {
+    font-size: 2rem;
+    color: #8b6f47;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.legal-documents-section header p {
+    color: #666;
+    font-size: 1.1rem;
+    font-style: normal;
+}
+
+.legal-documents-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.legal-doc-card {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border-left: 4px solid #d4a574;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+}
+
+.legal-doc-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(139, 111, 71, 0.03) 0%, transparent 100%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+}
+
+.legal-doc-card:hover::before {
+    opacity: 1;
+}
+
+.legal-doc-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    border-left-color: #8b6f47;
+}
+
+.doc-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #8b6f47, #d4a574);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 12px rgba(139, 111, 71, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.legal-doc-card:hover .doc-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.doc-icon i {
+    font-size: 2rem;
+    color: white;
+}
+
+.doc-content h4 {
+    font-size: 1.3rem;
+    color: #8b6f47;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.doc-subtitle {
+    font-size: 0.95rem;
+    color: #c85a54;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    font-style: italic;
+}
+
+.doc-description {
+    color: #666;
+    line-height: 1.7;
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+
+.doc-download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background: linear-gradient(135deg, #8b6f47, #d4a574);
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(139, 111, 71, 0.3);
+    align-self: flex-start;
+}
+
+.doc-download-btn:hover {
+    background: linear-gradient(135deg, #6d5535, #b88c5f);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(139, 111, 71, 0.4);
+    color: white;
+}
+
+.doc-download-btn i {
+    font-size: 1rem;
+}
+
+
+/* Responsive untuk document cards */
+
+@media screen and (max-width: 768px) {
+    .legal-documents-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    .legal-doc-card {
+        padding: 1.5rem;
+    }
+    .legal-documents-section {
+        padding: 2rem 1rem;
+    }
+    .doc-icon {
+        width: 50px;
+        height: 50px;
+    }
+    .doc-icon i {
+        font-size: 1.5rem;
+    }
+}

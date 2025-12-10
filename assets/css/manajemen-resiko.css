@@ -1,0 +1,866 @@
+/* Manajemen Resiko Custom Styles */
+
+
+/* ============================================
+   CRITICAL FIX - Ensure content is visible
+   ============================================ */
+
+.wrapper.style1 {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: #fff !important;
+    padding: 4em 0 !important;
+}
+
+.wrapper.style1 .container {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+#main.special,
+article#main,
+article#main.special {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    position: relative;
+    z-index: 1;
+}
+
+#main.special>section,
+article#main>section,
+article#main.special>section {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+#main.special header,
+article#main header {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+
+/* Intro Section */
+
+.intro-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2.5em;
+    border-radius: 12px;
+    margin-bottom: 2.5em;
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+}
+
+.intro-section h3 {
+    color: white;
+    margin-bottom: 1em;
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+.intro-section p {
+    line-height: 1.9;
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 1.05em;
+}
+
+
+/* Process Section */
+
+.process-section {
+    margin: 3em 0;
+}
+
+.process-section h3 {
+    color: #667eea;
+    font-size: 2em;
+    margin-bottom: 2em;
+    text-align: center;
+    padding-bottom: 0.5em;
+    border-bottom: 3px solid #667eea;
+}
+
+.process-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 1.5em;
+    margin: 2em 0;
+}
+
+.process-step {
+    background: white;
+    padding: 2em;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    flex: 1;
+    min-width: 220px;
+    transition: all 0.3s ease;
+    border-top: 4px solid #667eea;
+}
+
+.process-step:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+}
+
+.step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-size: 1.8em;
+    font-weight: bold;
+    border-radius: 50%;
+    margin-bottom: 1em;
+}
+
+.process-step h4 {
+    color: #667eea;
+    font-size: 1.3em;
+    margin-bottom: 0.8em;
+}
+
+.process-step p {
+    color: #666;
+    line-height: 1.6;
+}
+
+.step-number-arrow {
+    display: none;
+}
+
+
+/* Identification Section */
+
+.identification-section {
+    background: #f8f9fa;
+    padding: 2.5em;
+    border-radius: 12px;
+    margin: 2.5em 0;
+    border-left: 5px solid #667eea;
+}
+
+.identification-section h3 {
+    color: #667eea;
+    font-size: 2em;
+    margin-bottom: 1.5em;
+}
+
+.identification-section h4 {
+    color: #764ba2;
+    font-size: 1.4em;
+    margin: 2em 0 1.2em;
+}
+
+.identification-intro {
+    background: white;
+    padding: 1.5em;
+    border-radius: 8px;
+    margin-bottom: 2em;
+    border-left: 4px solid #667eea;
+}
+
+.method-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2em;
+    margin: 2em 0;
+}
+
+.method-card {
+    background: white;
+    padding: 2em;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border-top: 4px solid #667eea;
+}
+
+.method-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.15);
+}
+
+.method-icon {
+    font-size: 3em;
+    margin-bottom: 0.8em;
+}
+
+.method-card h5 {
+    color: #667eea;
+    font-size: 1.2em;
+    margin-bottom: 0.8em;
+}
+
+.method-card p {
+    color: #666;
+    line-height: 1.7;
+    font-size: 0.95em;
+}
+
+
+/* Hazard Types List */
+
+.hazard-types-list {
+    margin: 2em 0;
+}
+
+.hazard-type-item {
+    background: white;
+    border-radius: 10px;
+    margin-bottom: 1.5em;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.hazard-type-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 1.5em;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.hazard-type-header:hover {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+.hazard-type-header h5 {
+    margin: 0;
+    font-size: 1.1em;
+}
+
+.toggle-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid white;
+    color: white;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.toggle-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.1);
+}
+
+.hazard-type-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+    background: #f8f9fa;
+}
+
+.hazard-type-content.active {
+    max-height: 600px;
+    padding: 2em;
+}
+
+.hazard-type-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.hazard-type-content li {
+    padding: 0.8em 0;
+    border-bottom: 1px solid #e0e0e0;
+    color: #555;
+    line-height: 1.6;
+}
+
+.hazard-type-content li:last-child {
+    border-bottom: none;
+}
+
+.hazard-type-content li:before {
+    content: "▶ ";
+    color: #667eea;
+    margin-right: 0.5em;
+    font-size: 0.8em;
+}
+
+
+/* Assessment Section */
+
+.assessment-section {
+    margin: 3em 0;
+}
+
+.assessment-section h3 {
+    color: #667eea;
+    font-size: 2em;
+    margin-bottom: 1.5em;
+    text-align: center;
+    padding-bottom: 0.5em;
+    border-bottom: 3px solid #667eea;
+}
+
+.assessment-section h4 {
+    color: #764ba2;
+    font-size: 1.4em;
+    margin: 2em 0 1.2em;
+}
+
+.assessment-factors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2em;
+    margin: 2em 0;
+}
+
+.factor-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2em;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+}
+
+.factor-icon {
+    font-size: 3em;
+    margin-bottom: 0.8em;
+}
+
+.factor-card h4 {
+    color: #ffd700;
+    font-size: 1.4em;
+    margin-bottom: 0.8em;
+}
+
+.factor-card p {
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.95);
+    margin-bottom: 1em;
+    font-weight: 500;
+}
+
+.factor-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.factor-card li {
+    padding: 0.6em 0;
+    padding-left: 1.5em;
+    position: relative;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.factor-card li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #ffd700;
+    font-weight: bold;
+}
+
+
+/* Risk Matrix */
+
+.risk-matrix {
+    background: white;
+    padding: 2em;
+    border-radius: 12px;
+    margin: 2em 0;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+}
+
+.risk-matrix table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.risk-matrix thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.risk-matrix th {
+    padding: 1em;
+    text-align: left;
+    font-weight: 600;
+}
+
+.risk-matrix td {
+    padding: 1em;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.risk-low {
+    background: #d4edda;
+}
+
+.risk-low td {
+    color: #155724;
+}
+
+.risk-medium {
+    background: #fff3cd;
+}
+
+.risk-medium td {
+    color: #856404;
+}
+
+.risk-high {
+    background: #f8d7da;
+}
+
+.risk-high td {
+    color: #721c24;
+}
+
+
+/* Example Assessments */
+
+.example-assessments {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2em;
+    margin: 2em 0;
+}
+
+.assessment-example {
+    background: white;
+    padding: 2em;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    border-left: 4px solid #667eea;
+}
+
+.assessment-example h5 {
+    color: #667eea;
+    font-size: 1.2em;
+    margin-bottom: 1em;
+}
+
+.assessment-example p {
+    color: #555;
+    line-height: 1.8;
+    font-size: 0.95em;
+}
+
+
+/* Control Section */
+
+.control-section {
+    margin: 3em 0;
+}
+
+.control-section h3 {
+    color: #667eea;
+    font-size: 2em;
+    margin-bottom: 1.5em;
+    text-align: center;
+    padding-bottom: 0.5em;
+    border-bottom: 3px solid #667eea;
+}
+
+.hierarchy-controls {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5em;
+    margin: 2em 0;
+}
+
+.control-level {
+    background: linear-gradient(135deg, #f5f7fa 0%, #f0f3f7 100%);
+    padding: 2em;
+    border-radius: 12px;
+    border-left: 5px solid #667eea;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.level-number {
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+
+.control-level h4 {
+    color: #667eea;
+    font-size: 1.3em;
+    margin-bottom: 0.5em;
+}
+
+.control-level p {
+    color: #555;
+    margin-bottom: 1em;
+    font-weight: 500;
+}
+
+.control-example {
+    background: white;
+    padding: 1em;
+    border-radius: 8px;
+    border-left: 3px solid #ffd700;
+    color: #333;
+    font-size: 0.95em;
+}
+
+
+/* Control Examples Table */
+
+.control-examples-table {
+    background: white;
+    padding: 2em;
+    border-radius: 12px;
+    margin: 2em 0;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+}
+
+.control-examples-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.control-examples-table thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.control-examples-table th {
+    padding: 1em;
+    text-align: left;
+    font-weight: 600;
+}
+
+.control-examples-table td {
+    padding: 1em;
+    border-bottom: 1px solid #e0e0e0;
+    color: #555;
+}
+
+.control-examples-table tr:hover {
+    background: #f8f9fa;
+}
+
+
+/* Monitoring Section */
+
+.monitoring-section {
+    margin: 3em 0;
+}
+
+.monitoring-section h3 {
+    color: #667eea;
+    font-size: 2em;
+    margin-bottom: 1.5em;
+    text-align: center;
+    padding-bottom: 0.5em;
+    border-bottom: 3px solid #667eea;
+}
+
+.monitoring-activities {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2em;
+    margin: 2em 0;
+}
+
+.activity-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2em;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+}
+
+.activity-card h4 {
+    color: #ffd700;
+    font-size: 1.3em;
+    margin-bottom: 1em;
+}
+
+.activity-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.activity-card li {
+    padding: 0.6em 0;
+    padding-left: 1.5em;
+    position: relative;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+.activity-card li:before {
+    content: "▪";
+    position: absolute;
+    left: 0;
+    color: #ffd700;
+}
+
+
+/* HIRARC Section */
+
+.hirarc-section {
+    background: #f8f9fa;
+    padding: 2.5em;
+    border-radius: 12px;
+    margin: 2.5em 0;
+    border-top: 5px solid #667eea;
+}
+
+.hirarc-section h3 {
+    color: #667eea;
+    font-size: 2em;
+    margin-bottom: 1.5em;
+    text-align: center;
+}
+
+.hirarc-section p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 2em;
+}
+
+.hirarc-framework {
+    background: white;
+    padding: 2em;
+    border-radius: 12px;
+    margin: 2em 0;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.hirarc-step {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 1.5em;
+    border-radius: 10px;
+    margin: 1em 0;
+    text-align: center;
+}
+
+.step-title {
+    font-size: 1.3em;
+    font-weight: 600;
+    margin-bottom: 0.5em;
+}
+
+.step-content p {
+    color: rgba(255, 255, 255, 0.95);
+    margin: 0;
+}
+
+.hirarc-arrow {
+    text-align: center;
+    font-size: 1.5em;
+    color: #667eea;
+    margin: 0.5em 0;
+}
+
+.hirarc-section h4 {
+    color: #667eea;
+    font-size: 1.4em;
+    margin: 2em 0 1em;
+}
+
+.hirarc-benefits {
+    background: white;
+    padding: 2em;
+    border-radius: 10px;
+    border-left: 4px solid #667eea;
+}
+
+.hirarc-benefits li {
+    padding: 0.8em 0;
+    color: #555;
+    line-height: 1.7;
+}
+
+
+/* Conclusion Section */
+
+.conclusion-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 2.5em;
+    border-radius: 12px;
+    margin: 2.5em 0;
+    box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+}
+
+.conclusion-section h3 {
+    color: white;
+    margin-bottom: 1em;
+    font-size: 1.8em;
+    font-weight: 700;
+}
+
+.conclusion-section p {
+    line-height: 1.9;
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 1.05em;
+    margin-bottom: 1em;
+}
+
+.conclusion-section ol {
+    list-style: decimal;
+    padding-left: 2em;
+}
+
+.conclusion-section li {
+    margin: 0.8em 0;
+    color: rgba(255, 255, 255, 0.95);
+    line-height: 1.7;
+}
+
+
+/* CTA Section */
+
+.cta-section {
+    text-align: center;
+    padding: 2em 0;
+    margin: 2em 0;
+}
+
+.cta-section .button {
+    margin: 0.5em;
+    display: inline-block;
+}
+
+
+/* Responsive Design */
+
+@media screen and (max-width: 1024px) {
+    .process-container {
+        flex-direction: column;
+    }
+    .method-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    .assessment-factors {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 980px) {
+    .identification-section,
+    .hirarc-section,
+    .conclusion-section {
+        padding: 2em 1.5em;
+    }
+    .hazard-types-list,
+    .method-grid,
+    .example-assessments,
+    .monitoring-activities {
+        gap: 1.5em;
+    }
+    .process-step {
+        min-width: 180px;
+        padding: 1.5em;
+    }
+    .process-step h4 {
+        font-size: 1.1em;
+    }
+}
+
+@media screen and (max-width: 736px) {
+    .process-container {
+        flex-direction: column;
+    }
+    .method-grid,
+    .example-assessments,
+    .monitoring-activities {
+        grid-template-columns: 1fr;
+    }
+    .assessment-factors {
+        grid-template-columns: 1fr;
+    }
+    .factor-card,
+    .activity-card {
+        padding: 1.5em;
+    }
+    .identification-section,
+    .hirarc-section,
+    .conclusion-section {
+        padding: 1.5em 1em;
+    }
+    .hazard-type-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .hazard-type-header h5 {
+        margin-bottom: 0.8em;
+    }
+    .toggle-btn {
+        width: 30px;
+        height: 30px;
+        font-size: 1em;
+    }
+    .risk-matrix,
+    .control-examples-table {
+        padding: 1em;
+    }
+    .risk-matrix table,
+    .control-examples-table table {
+        font-size: 0.9em;
+    }
+    .risk-matrix th,
+    .risk-matrix td,
+    .control-examples-table th,
+    .control-examples-table td {
+        padding: 0.7em;
+    }
+}
+
+
+/* Animations */
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hazard-type-content.active {
+    animation: slideDown 0.4s ease;
+}
+
+
+/* Print Styles */
+
+@media print {
+    .process-step,
+    .method-card,
+    .factor-card,
+    .activity-card {
+        page-break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+    .intro-section,
+    .conclusion-section {
+        background: #f5f5f5 !important;
+        color: #000 !important;
+    }
+}

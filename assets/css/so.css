@@ -1,0 +1,58 @@
+@import "materi-baru.css";
+
+/* ============================================
+   Halaman SO - Standard Operasional
+   Accent: Blue (#2563eb)
+   ============================================ */
+
+:root {
+    --accent: #2563eb;
+    --accent-dark: #1d4ed8;
+    --accent-soft: #dbeafe;
+}
+
+.page-hero {
+    background: radial-gradient(circle at 15% 20%, rgba(37, 99, 235, 0.25), transparent 40%), radial-gradient(circle at 80% 10%, rgba(37, 99, 235, 0.18), transparent 35%), linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+}
+
+.callout {
+    border-left-color: var(--accent);
+    background: linear-gradient(135deg, var(--accent-soft) 0%, #f8fafc 100%);
+}
+
+.info-card:hover {
+    border-color: var(--accent);
+}
+
+.info-card:hover .icon {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+}
+
+.accordion summary::after {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--accent-dark) 100%);
+}
+
+.section-label {
+    background: linear-gradient(135deg, var(--accent-soft) 0%, #eff6ff 100%);
+    color: var(--accent);
+    border-color: rgba(37, 99, 235, 0.2);
+}
+
+
+/* Styled Table - Blue theme */
+
+.styled-table thead tr {
+    background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%);
+}
+
+.styled-table tbody tr:hover {
+    background: #eff6ff;
+}
+
+.styled-table tbody td:first-child {
+    color: var(--accent);
+}
+
+.legend .dot {
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.3);
+}
